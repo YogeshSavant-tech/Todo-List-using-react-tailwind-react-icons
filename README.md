@@ -1,16 +1,136 @@
-# React + Vite
+# 📝 Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Todo List** application built with **React**, **Vite**, **Tailwind CSS**, and **React Icons**. It helps users organize daily tasks with an intuitive interface and stores data locally in the browser.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ➕ Add new tasks
+* ✏️ Edit existing tasks
+* 🗑️ Delete tasks
+* ✅ Mark tasks as completed
+* 👀 Show/Hide completed tasks
+* 💾 Automatic local storage support (tasks remain after refreshing the page)
+* 📱 Fully responsive design
+* 🎨 Clean UI built with Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React**
+* **Vite**
+* **Tailwind CSS**
+* **React Icons**
+* **JavaScript (ES6+)**
+* **Local Storage API**
+
+---
+
+## 📂 Project Structure
+
+```
+Todo-List/
+│── public/
+│── src/
+│   ├── components/
+│   │   └── Navbar.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── index.css
+│── package.json
+│── vite.config.js
+│── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YogeshSavant-tech/Todo-List-using-react-tailwind-react-icons.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Todo-List-using-react-tailwind-react-icons
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of your application here.
+
+Example:
+
+```
+screenshots/
+├── home.png
+├── add-task.png
+├── completed-task.png
+```
+
+---
+
+## 🎯 Future Improvements
+
+* 🌙 Dark Mode
+* 🔍 Search Todos
+* 🏷️ Task Categories
+* 📅 Due Date Support
+* ⭐ Priority Levels
+* ☁️ Cloud Database Integration
+* 🔐 User Authentication
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push the branch
+5. Open a Pull Request
+
+---
+
+## 👨‍💻 Author
+
+**Yogesh Savant**
+
+* GitHub: https://github.com/YogeshSavant-tech
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+### ⭐ If you found this project useful, please give it a Star on GitHub!
