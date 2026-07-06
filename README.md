@@ -75,7 +75,7 @@ npm run dev
 Open your browser and visit:
 
 ```
-http://localhost:5173
+http://localhost:5175
 ```
 
 ---
@@ -87,6 +87,7 @@ Add screenshots of your application here.
 Example:
 
 ```
+
 screenshots/
 ├── home.png
 ├── add-task.png
